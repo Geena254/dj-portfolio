@@ -22,15 +22,43 @@ export default function WiraPage() {
       description: "The latest edition of Wira, celebrating African dance music by the coast.",
     },
     {
-      name: "Wira Nairobi Takeover",
+      name: "Wira Kilifi 8.0",
+      location: "The Terrace, Kilifi, Kenya",
+      date: "2024",
+      image: "/images/wira 8.0.jpeg",
+      description: "The eighth edition of Wira, continuing the tradition of celebrating African dance music.",
+    },
+    {
+      name: "Wira Beach Vibes",
       location: "The Alchemist, Nairobi, Kenya",
       date: "25th October 2024",
-      image: "/placeholder.svg?height=400&width=600",
+      image: "/images/wirabeach.jpg",
       description: "Bringing the Wira energy to the capital city for an unforgettable night.",
     },
     {
+      name: "Wira 6th Edition 6.0",
+      location: "Kilifi, Kenya",
+      date: "2024",
+      image: "/images/wira-hello.jpg",
+      description: "The sixth edition of Wira, continuing the tradition of celebrating African dance music.",
+    },
+    {
+      name: "Wira Goes To The Beach",
+      location: "Fisherman's Creek, Shanzu, Kenya",
+      date: "2024",
+      image: "/images/wira event latest.jpg",
+      description: "Wira brings the party to the beach for an unforgettable night.",
+    },
+    {
+      name: "Wira 7th Edition 7.0",
+      location: "Kilifi, Kenya",
+      date: "2023",
+      image: "/images/wira-kilifi.jpg",
+      description: "The seventh edition of Wira, showcasing the evolution of African dance music.",
+    },
+    {
       name: "Wira Beach Vibe",
-      location: "Diani Beach, Kenya",
+      location: "Fisherman's Creek, Shanzu, Kenya",
       date: "12th July 2024",
       image: "/images/wira beach vibe.jpg",
       description: "A special daytime session with deep house and afro beats by the ocean.",
@@ -287,7 +315,7 @@ export default function WiraPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
               {wiraPhilosophy.map((item, index) => (
                 <motion.div
                   key={index}

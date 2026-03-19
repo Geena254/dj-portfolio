@@ -15,21 +15,18 @@ export default function ArtGalleryPage() {
   const [currentSlide, setCurrentSlide] = useState(0)
 
   const slides = [
-    { src: "/images/artistdj.jpg", alt: "Art Gallery Hero" },
-    { src: "/images/djartist.jpg", alt: "Abstract Art" },
-    { src: "/images/dj-mix.jpg", alt: "Digital Art" },
+    { src: "/images/img1.jpg", alt: "" },
+    { src: "/images/img8.jpg", alt: "" },
+    { src: "/images/img2.jpg", alt: "" },
   ]
 
-  const djGalleryImages = [
-    { src: "/images/img9.jpg", alt: "Shangatatu at BTB" },
-    { src: "/images/img8.jpg", alt: "Wira 9.0" },
-    { src: "/images/img7.PNG", alt: "Wira 10.0" },
-    { src: "/images/img6.PNG", alt: "Spin sesh" },
-    { src: "/images/img5.jpg", alt: "Wira 9.0" },
-    { src: "/images/img4.HEIC", alt: "BTB Moment" },
-    { src: "/images/img3.HEIC", alt: "Wira 9.0" },
-    { src: "/images/img2.jpg", alt: "Wira 9.0" },
-    { src: "/images/img1.jpg", alt: "Wira 9.0" },
+  const artGalleryImages = [
+    { src: "/images/img9.jpg", alt: "" },
+    { src: "/images/img8.jpg", alt: "" },
+    { src: "/images/img6.PNG", alt: "" },
+    { src: "/images/img5.jpg", alt: "" },
+    { src: "/images/img2.jpg", alt: "" },
+    { src: "/images/img1.jpg", alt: "" },
   ]
 
   // Auto-advance slides
@@ -194,7 +191,7 @@ export default function ArtGalleryPage() {
             <div className="mb-16 text-center">
               <div className="flex items-center justify-center gap-2 mb-4">
                 <div className="h-1 w-10 bg-secondary rounded-full"></div>
-                <h2 className="text-4xl font-bold gradient-text">DJ Gallery</h2>
+                <h2 className="text-4xl font-bold gradient-text">Artistry Gallery</h2>
                 <div className="h-1 w-10 bg-secondary rounded-full"></div>
               </div>
             </div>
@@ -202,7 +199,7 @@ export default function ArtGalleryPage() {
               <motion.div
                 className="flex gap-6"
                 animate={{
-                  x: [0, -264 * djGalleryImages.length],
+                  x: [0, -264 * artGalleryImages.length],
                 }}
                 transition={{
                   x: {
@@ -213,7 +210,7 @@ export default function ArtGalleryPage() {
                   },
                 }}
               >
-                {[...djGalleryImages, ...djGalleryImages].map((image, index) => (
+                {[...artGalleryImages, ...artGalleryImages].map((image, index) => (
                   <motion.div
                     key={index}
                     className="relative flex-shrink-0 w-60 h-56 rounded-2xl overflow-hidden group cursor-pointer"

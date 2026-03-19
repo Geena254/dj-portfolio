@@ -31,6 +31,62 @@ export default function MixesPage() {
 
   const allMixes = [
     {
+      id: "XfQG0IDveek",
+      title: "Nairobi Chronicles",
+      views: "1.0K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "tbOqBo25Ctw",
+      title: "Shangatatu Therapy 53 - Deep grooves",
+      views: "1.1K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "znwwGiSRYeM",
+      title: "Shangatatu Therapy 53 - WIRA Beach Vibes",
+      views: "0.8K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "P1BdPRWoMAw",
+      title: "Wira Beach Amapiano Intro",
+      views: "1.3K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "lKin0odkSNQ",
+      title: "Shangatatu at Distant Relatives NYD",
+      views: "1.2K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "M1B36wx4R5A",
+      title: "Shangatatu Live at Wira 10.0",
+      views: "2.1K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "ro0W5nconOU",
+      title: "Shangatatu's Afro House Sunset Mix",
+      views: "1.5K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
+      id: "xiXUp-p8M50",
+      title: "Shangatatu Deep Tribal Sessions",
+      views: "0.9K",
+      platform: "YouTube",
+      icon: Youtube,
+    },
+    {
       id: "pKNEODiRdEk",
       title: "Shangatatu Live at Salty's Kite Village",
       views: "0.8K",

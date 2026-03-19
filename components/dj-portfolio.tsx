@@ -30,8 +30,8 @@ export default function DJPortfolio() {
   const [currentSlide, setCurrentSlide] = useState(0)
   const slides = [
     { src: "/images/dj-mix.jpg", alt: "" },
-    { src: "/images/_DSF4970.jpg", alt: "" },
-    { src: "/images/_DSF4984.jpg", alt: "" },
+    { src: "/images/dj-event.jpg", alt: "" },
+    { src: "/images/wira-face.jpg", alt: "" },
   ]
 
   // Auto-advance slides
@@ -70,22 +70,23 @@ export default function DJPortfolio() {
 
   const djGalleryImages = [
     { src: "/images/shang.jpg", alt: "Shangatatu at BTB" },
-    { src: "/images/IMG_8094.JPEG.jpg", alt: "Wira 9.0" },
+    { src: "/images/IMG_8094.jpg", alt: "Wira 9.0" },
+    { src: "/images/dj-back.jpg", alt:"" },
+    { src: "/images/_DSF4970.jpg", alt: "" },
     { src: "/images/s7.jpg", alt: "Wira 10.0" },
+    { src: "/images/wira-post.jpg", alt: "Wira Beach Vibes" },
     { src: "/images/get.webp", alt: "Spin sesh" },
-    { src: "/images/IMG_8064.JPG", alt: "Wira 9.0" },
+    { src: "/images/beneath-the-baobab.jpg", alt:"" },
+    { src: "/images/_DSF4984.jpg", alt: "" },
+    { src: "/images/dj-event.jpg", alt:"" },
     { src: "/images/shangatatu-beach.jpg", alt: "BTB Moment" },
     { src: "/images/BK 7.jpg", alt: "Wira 9.0 Event" },
     { src: "/images/BK 9.jpg", alt: "Wira Performance" },
-    { src: "/images/IMG_8088.JPEG.jpg", alt: "Wira 9.0" },
-    { src: "/images/img1.jpg", alt: "Wira 9.0" },
-    { src: "/images/s4.jpg", alt: "Shangatatu Day Set" },
-    { src: "/images/dj-event.jpg", alt: "Wira Hello Moment" },
-    { src: "/images/IMG_8065.JPG", alt: "Wira 9.0" },
-    { src: "/images/mixes.jpg", alt: "Wira Post Event" },
+    { src: "/images/IMG_8088.jpg", alt: "Wira 9.0" },
+    { src: "/images/dj-mix.jpg", alt:"" },
     { src: "/images/shang1.jpg", alt: "Wira 9.0 Stage" },
+    { src: "/images/wira-face.jpg", alt:"" },
     { src: "/images/s3.jpg", alt: "Shangatatu Night Set" },
-    { src: "/images/img2.jpg", alt: "Wira 9.0" },
   ]
 
   return (
@@ -250,8 +251,8 @@ export default function DJPortfolio() {
                   className="prose prose-invert max-w-none"
                 >
                   <p className="text-xl text-gray-300 leading-relaxed">
-                    Who is Shangatatu?<br />
-                    Shangatatu is a multi-hyphenate brand featuring the pioneer- Ian Luganje Ziro, his art and merchandise creations,lastly,
+                    What is Shangatatu?<br />
+                    Shangatatu is a multi-hyphenate brand featuring the pioneer- Ian Luganje Ziro, his art and merchandise creations, lastly,
                     Ian’s musical interpretation in Dj format and music production.<br />
                     Shangatatu is a vibrant creative born and rooted on Kenya's coast channeling positive frequencies
                     through African dance music, merchandise and art into hypnotic, tribal soundscapes that speak to
@@ -357,19 +358,19 @@ export default function DJPortfolio() {
           <div className="mx-auto max-w-6xl">
             <div className="grid grid-cols-2 gap-8 md:grid-cols-4 p-8 rounded-2xl backdrop-blur-md bg-white/5 border border-white/10 shadow-xl">
               <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">200+</h3>
+                <h3 className="text-4xl font-bold gradient-text">60+</h3>
                 <p className="text-sm text-gray-400">Shows Performed</p>
               </div>
               <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">20+</h3>
+                <h3 className="text-4xl font-bold gradient-text">5+</h3>
                 <p className="text-sm text-gray-400">Countries Visited</p>
               </div>
               <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">100k+</h3>
+                <h3 className="text-4xl font-bold gradient-text">10k+</h3>
                 <p className="text-sm text-gray-400">Monthly Listeners</p>
               </div>
               <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">100+</h3>
+                <h3 className="text-4xl font-bold gradient-text">50+</h3>
                 <p className="text-sm text-gray-400">Released Mix Tracks</p>
               </div>
             </div>
@@ -395,24 +396,24 @@ export default function DJPortfolio() {
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
               {[
                 {
-                  id: "pKNEODiRdEk",
-                  title: "Shangatatu Live at Salty's Kite Village",
-                  views: "0.8K",
+                  id: "lKin0odkSNQ",
+                  title: "ONCE UPON A MEKATILILI SUNSET ; SHANGATATU & DERRICK",
+                  views: "1.2K",
                 },
                 {
-                  id: "moaLC_1fAFU",
-                  title: "Shangatatu's BENEATH THE BAOBAB's N.Y.E Sunrise Mix",
-                  views: "2.5K",
+                  id: "M1B36wx4R5A",
+                  title: "Shangatatu Lame Capsule Mix",
+                  views: "2.1K",
                 },
                 {
-                  id: "Yg3FI1IIfZg",
-                  title: "Shangatatu Live at Kilifi New Year 2024",
-                  views: "1.8K",
+                  id: "ro0W5nconOU",
+                  title: "Shangatatu's RaveCave's Mix",
+                  views: "1.5K",
                 },
                 {
-                  id: "pKNEODiRdEk",
-                  title: "Shangatatu Live at Salty's Kite Village",
-                  views: "0.8K",
+                  id: "xiXUp-p8M50",
+                  title: "About The Afterz",
+                  views: "0.9K",
                 },
               ].map((mix) => (
                 <div key={mix.id} className="group">

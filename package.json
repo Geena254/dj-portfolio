@@ -51,7 +51,7 @@
     "next": "^15.5.14",
     "next-themes": "^0.2.1",
     "react": "^18.3.1",
-    "react-day-picker": "^8.10.0",
+    "react-day-picker": "^9.14.0",
     "react-dom": "^18.3.1",
     "react-hook-form": "^7.48.0",
     "react-resizable-panels": "^4.6.2",

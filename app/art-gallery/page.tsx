@@ -310,7 +310,7 @@ export default function ArtGalleryPage() {
             <p>
               Website designed by{" "}
               <a
-                href="https://georginadev.vercel.app"
+                href="https://iamgeorginakimani.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-secondary hover:underline inline-flex items-center"

@@ -30,6 +30,15 @@ export default function EventsPage() {
       url: "https://www.turnapp.events/events/144",
       created_at: new Date().toISOString(),
     },
+    {
+      id: "2",
+      title: "Diani Pool Party Ep IV",
+      date: "Sunday 18th April 2026",
+      location: "Villa Mandharini, Diani Beach Road",
+      image_url: "/pool.jpeg",
+      url: "https://www.turnapp.events/events/fd473070-22b4-11f1-aa4f-317e9846f011",
+      created_at: new Date().toISOString(),
+    },
   ]
 
   // Static fallback events
@@ -390,7 +399,7 @@ export default function EventsPage() {
                   { name: "Papa Remo Beach Parties" },
                   { name: "WIRA Festivals" },
                   { name: "Moonshine beach bar Mombasa" },
-                  { name: "Cosmic Currents", years: "2023-2024" }
+                  { name: "Cosmic Currents" }
                 ].map((event, index) => (
                   <motion.div
                     key={index}
@@ -404,7 +413,6 @@ export default function EventsPage() {
                       <div className="w-2 h-2 bg-secondary rounded-full"></div>
                       <span className="text-white font-medium">{event.name}</span>
                     </div>
-                    <span className="text-secondary text-sm">{event.years}</span>
                   </motion.div>
                 ))}
               </div>
@@ -497,7 +505,7 @@ export default function EventsPage() {
             <p>
               Website designed by{" "}
               <a
-                href="https://georginadev.vercel.app"
+                href="https://iamgeorginakimani.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-secondary hover:underline inline-flex items-center"

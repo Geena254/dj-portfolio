@@ -493,7 +493,7 @@ export default function WiraPage() {
             <p>
               Website designed by{" "}
               <a
-                href="https://georginadev.vercel.app"
+                href="https://iamgeorginakimani.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-secondary hover:underline inline-flex items-center"

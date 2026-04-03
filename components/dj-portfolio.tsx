@@ -351,33 +351,6 @@ export default function DJPortfolio() {
         </section>
       </SectionTransition>
 
-
-      {/* Stats Section */}
-      <SectionTransition>
-        <section className="relative px-4 py-16 md:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl">
-            <div className="grid grid-cols-2 gap-8 md:grid-cols-4 p-8 rounded-2xl backdrop-blur-md bg-white/5 border border-white/10 shadow-xl">
-              <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">60+</h3>
-                <p className="text-sm text-gray-400">Shows Performed</p>
-              </div>
-              <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">5+</h3>
-                <p className="text-sm text-gray-400">Countries Visited</p>
-              </div>
-              <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">10k+</h3>
-                <p className="text-sm text-gray-400">Monthly Listeners</p>
-              </div>
-              <div className="space-y-2 text-center">
-                <h3 className="text-4xl font-bold gradient-text">50+</h3>
-                <p className="text-sm text-gray-400">Released Mix Tracks</p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </SectionTransition>
-
       {/* YouTube Mixes Section */}
       <SectionTransition>
         <section id="mixes" className="relative px-4 py-20 md:px-6 lg:px-8">
@@ -771,7 +744,7 @@ export default function DJPortfolio() {
             <p>
               Website designed by{" "}
               <a
-                href="https://georginadev.vercel.app"
+                href="https://iamgeorginakimani.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-secondary hover:underline inline-flex items-center"

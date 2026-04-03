@@ -16,9 +16,21 @@ import type { Event } from "@/lib/event-utils"
 
 export default function EventsPage() {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [upcomingEvents, setUpcomingEvents] = useState<Event[]>([])
+  // const [upcomingEvents, setUpcomingEvents] = useState<Event[]>([])
   const [pastEvents, setPastEvents] = useState<Event[]>([])
   const [loading, setLoading] = useState(true)
+
+  const upcomingEvents: Event[] = [
+    {
+      id: "1",
+      title: "Wira Goes To The Beach",
+      date: "Sunday 12th April 2026",
+      location: "Fisherman's Creek, Shanzu Beach",
+      image_url: "/images/upcoming1.jpeg",
+      url: "https://www.turnapp.events/events/144",
+      created_at: new Date().toISOString(),
+    },
+  ]
 
   // Static fallback events
   const staticFallbackEvents: Event[] = [
@@ -112,16 +124,6 @@ export default function EventsPage() {
       description: "Underground house music experience",
       created_at: new Date().toISOString(),
     },
-    {
-      id: "10",
-      title: "Tomorrowland",
-      event_date: "July 2023",
-      location: "Boom, Belgium",
-      image_url: "/images/tomorrowland.jpg",
-      link_url: "",
-      description: "World's largest electronic dance music festival",
-      created_at: new Date().toISOString(),
-    },
   ]
 
   const slides = [
@@ -171,13 +173,13 @@ export default function EventsPage() {
 
         // Categorize events
         const { upcoming, past } = categorizeEvents(eventsToUse)
-        setUpcomingEvents(upcoming)
+        // setUpcomingEvents(upcoming)
         setPastEvents(past)
       } catch (error) {
         console.error("[v0] Error fetching events:", error)
         // Fallback to static events if fetch fails
         const { upcoming, past } = categorizeEvents(staticFallbackEvents)
-        setUpcomingEvents(upcoming)
+        // setUpcomingEvents(upcoming)
         setPastEvents(past)
       } finally {
         setLoading(false)
@@ -315,7 +317,7 @@ export default function EventsPage() {
                         />
                       </div>
                       <CardContent className="p-6">
-                        <h3 className="mb-4 text-xl font-semibold text-white">{event.name}</h3>
+                        <h3 className="mb-4 text-xl font-semibold text-white">{event.title}</h3>
                         <div className="flex flex-col space-y-2">
                           <div className="flex items-center gap-2 text-sm text-gray-400">
                             <MapPin className="h-4 w-4 text-secondary" />

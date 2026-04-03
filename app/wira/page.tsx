@@ -15,6 +15,13 @@ import SectionTransition from "@/components/section-transition"
 export default function WiraPage() {
   const wiraEvents = [
     {
+      name: "Wira Goes To The Beach",
+      location: "Fisherman's Creek, Shanzu Beach",
+      date: "Sunday 12th April 2026",
+      image: "/images/upcoming1.jpeg",
+      description: "Join us this April as Wira brings the party to the beach for an unforgettable night.",
+    },
+    {
       name: "Wira Kilifi 9.0",
       location: "The Terrace, Kilifi, Kenya",
       date: "10th December 2024",

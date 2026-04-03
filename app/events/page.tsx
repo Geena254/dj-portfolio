@@ -302,7 +302,7 @@ export default function EventsPage() {
                       <div className="relative aspect-video">
                         <div className="img-hover-zoom h-full">
                           <ImageWithLoading
-                            src={event.image || "/placeholder.svg"}
+                            src={event.image_url || "/placeholder.svg"}
                             alt={event.name || event.title || "Event image"}
                             width={600}
                             height={400}

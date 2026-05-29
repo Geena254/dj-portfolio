@@ -24,10 +24,10 @@ export default function EventsPage() {
     {
       id: "1",
       title: "Wira Goes To The Beach",
-      date: "Sunday 12th April 2026",
+      date: "Sunday 31st May 2026",
       location: "Fisherman's Creek, Shanzu Beach",
-      image_url: "/images/upcoming1.jpeg",
-      url: "https://www.turnapp.events/events/144",
+      image_url: "/images/may 31st.jpeg",
+      url: "https://www.turnapp.events/events/146",
       created_at: new Date().toISOString(),
     },
     {

@@ -199,24 +199,30 @@ export default function WiraPage() {
       <SectionTransition>
         <section className="relative px-4 md:px-6 lg:px-8">
           <div className="mx-auto max-w-6xl">
-            <div className="grid gap-12 lg:grid-cols-2 items-center">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
               <motion.div
-                initial={{ opacity: 0, x: -50 }}
+                initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="relative aspect-video overflow-hidden rounded-2xl glass"
+                className="relative"
               >
-                <ImageWithLoading
-                  src="/images/wira-kilifi.jpg"
-                  alt="Wira Festival Crowd"
-                  width={800}
-                  height={450}
-                  className="object-cover h-full w-full"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
+                <div className="relative aspect-[12/12] w-full max-w-md mx-auto rounded-2xl overflow-hidden glass shadow-xl">
+                  <video
+                    muted
+                    autoPlay
+                    loop
+                    playsInline
+                    controls={false}
+                    className="w-full h-full object-cover"
+                    poster="/images/artistdj.jpg"
+                  >
+                    <source src="/wira - social media.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
               </motion.div>
               <motion.div
-                initial={{ opacity: 0, x: 50 }}
+                initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 className="space-y-6"

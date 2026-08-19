@@ -144,7 +144,7 @@ export default function DJPortfolio() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="mb-8 text-xxl md:text-2xl font-bold text-gray-200 max-w-2xl"
           >
-            Sultan Of Enjoyment
+            Vibes Sultan
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

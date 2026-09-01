@@ -52,7 +52,7 @@
     "next-themes": "^0.2.1",
     "react": "^18.3.1",
     "react-day-picker": "^8.10.0",
-    "react-dom": "^18.3.1",
+    "react-dom": "^19.2.4",
     "react-hook-form": "^7.48.0",
     "react-resizable-panels": "^4.6.2",
     "recharts": "^2.10.3",
@@ -64,7 +64,7 @@
   "devDependencies": {
     "@types/node": "^20",
     "@types/react": "^18",
-    "@types/react-dom": "^18",
+    "@types/react-dom": "^19",
     "autoprefixer": "^10.0.1",
     "eslint": "^8",
     "eslint-config-next": "^15.5.14",
